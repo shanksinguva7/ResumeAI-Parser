@@ -1,0 +1,5 @@
+{
+  "name": "ResumeAI Parser",
+  "description": "A professional-grade resume parsing tool using Gemini AI for high-accuracy data extraction and structured storage.",
+  "requestFramePermissions": []
+}
